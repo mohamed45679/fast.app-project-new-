@@ -1,0 +1,1 @@
+from fast import fast_function
